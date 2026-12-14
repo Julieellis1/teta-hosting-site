@@ -4,8 +4,8 @@ window.TETA = {
   currency: "₦",
   yearlyMonthsCharged: 10,          // yearly billing = pay for 10 months
   contact: {
-    email: "susriter@gmail.com",                      // e.g. "support@yourdomain.com"
-    whatsapp: "2347042819602"                    // digits only, with country code, e.g. "2348012345678"
+    email: "",                      // e.g. "support@yourdomain.com"
+    whatsapp: ""                    // digits only, with country code, e.g. "2348012345678"
   },
   loginUrl: "https://hosting.teta.dpdns.org/login",
   // bays = how many drive bays light up on the server drawing (out of 12)
